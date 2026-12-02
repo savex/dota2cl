@@ -87,3 +87,7 @@ To make a release:
    ```
 
 3. The release workflow runs the tests, builds the package, and publishes a GitHub release with the wheel and source archive attached.
+
+## License
+
+Released under the [MIT License](LICENSE).
